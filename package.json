@@ -1,14 +1,16 @@
 {
-  "name": "${PROJECT_NAME}",
-  "version": "1.0.0",
-  "description": "",
-  "main": "dist/index.js",
-  "scripts": {
-    "build": "tsc"
-  },
-  "dependencies": {},
+  "name": "complete",
+  "module": "/src/index.ts",
+  "type": "module",
+  "private": true,
   "devDependencies": {
-    "typescript": "^5.5.3"
+    "@types/bun": "^1.2.7",
+    "@types/jsonwebtoken": "^9.0.9"
   },
-  "private": true
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  }
 }
